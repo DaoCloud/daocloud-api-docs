@@ -45,14 +45,15 @@ nav:
                     - v0.109.1: openapi/amamba/v0.109.1.md
         - 容器:
             - 容器管理 OpenAPI:
+                - v0.52.0: openapi/kpanda/v0.52.0.md
                 - v0.50.x:
                     - v0.50.1: openapi/kpanda/v0.50.1.md
                     - v0.50.0: openapi/kpanda/v0.50.0.md
                 - v0.49.0: openapi/kpanda/v0.49.0.md
-                - v0.48.x:
-                    - v0.48.1: openapi/kpanda/v0.48.1.md
-                    - v0.48.0: openapi/kpanda/v0.48.0.md
                 - 早期版本:
+                    - v0.48.x:
+                        - v0.48.1: openapi/kpanda/v0.48.1.md
+                        - v0.48.0: openapi/kpanda/v0.48.0.md
                     - v0.47.x:
                         - v0.47.1: openapi/kpanda/v0.47.1.md
                         - v0.47.0: openapi/kpanda/v0.47.0.md
@@ -217,15 +218,16 @@ nav:
                     - v0.6.0: openapi/virtnest/v0.6.0.md
         - 微服务:
             - 可观测性 OpenAPI:
+                - v1.46.0: openapi/insight/v1.46.0.md
                 - v0.41.0: openapi/insight/v0.41.0.md
                 - v0.40.x:
                     - v0.40.1: openapi/insight/v0.40.1.md
                     - v0.40.0: openapi/insight/v0.40.0.md
-                - v0.39.x:
-                    - v0.39.2: openapi/insight/v0.39.2.md
-                    - v0.39.1: openapi/insight/v0.39.1.md
-                    - v0.39.0: openapi/insight/v0.39.0.md
                 - 早期版本:
+                    - v0.39.x:
+                        - v0.39.2: openapi/insight/v0.39.2.md
+                        - v0.39.1: openapi/insight/v0.39.1.md
+                        - v0.39.0: openapi/insight/v0.39.0.md
                     - v0.38.x:
                         - v0.38.2: openapi/insight/v0.38.2.md
                         - v0.38.1: openapi/insight/v0.38.1.md
@@ -724,7 +726,9 @@ nav:
                         - v0.1.2: openapi/mcamel/seaweedfs/seaweedfs-v0.1.2.md
         - 云原生 AI:
             - AI Lab OpenAPI:
-                - v0.32.0: openapi/baize/v0.32.0.md
+                - v0.32.x:
+                    - v0.32.1: openapi/baize/v0.32.1.md
+                    - v0.32.0: openapi/baize/v0.32.0.md
                 - v0.31.x:
                     - v0.31.1: openapi/baize/v0.31.1.md
                     - v0.31.0: openapi/baize/v0.31.0.md
@@ -748,10 +752,11 @@ nav:
                     - v0.16.0: openapi/hydra/v0.16.0.md
                 - v0.15.2: openapi/hydra/v0.15.2.md
             - 算力云 OpenAPI:
+                - v0.19.0: openapi/zestu/v0.19.0.md
                 - v0.18.0: openapi/zestu/v0.18.0.md
                 - v0.17.0: openapi/zestu/v0.17.0.md
-                - v0.16.0: openapi/zestu/v0.16.0.md
                 - 早期版本:
+                    - v0.16.0: openapi/zestu/v0.16.0.md
                     - v0.15.0: openapi/zestu/v0.15.0.md
                     - v0.14.0: openapi/zestu/v0.14.0.md
                     - v0.13.x:
@@ -791,12 +796,13 @@ nav:
                 - 早期版本:
                     - v0.2.0: openapi/topohub/v0.2.0.md
             - 全局管理 OpenAPI:
+                - v1.52.0: openapi/ghippo/v1.52.0.md
                 - v0.51.1: openapi/ghippo/v0.51.1.md
                 - v0.50.1: openapi/ghippo/v0.50.1.md
-                - v0.49.x:
-                    - v0.49.3: openapi/ghippo/v0.49.3.md
-                    - v0.49.0: openapi/ghippo/v0.49.0.md
                 - 早期版本:
+                    - v0.49.x:
+                        - v0.49.3: openapi/ghippo/v0.49.3.md
+                        - v0.49.0: openapi/ghippo/v0.49.0.md
                     - v0.48.x:
                         - v0.48.1: openapi/ghippo/v0.48.1.md
                         - v0.48.0: openapi/ghippo/v0.48.0.md
