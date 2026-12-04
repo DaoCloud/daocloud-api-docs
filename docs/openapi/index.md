@@ -23,10 +23,10 @@ hide:
 
     ---
 
-    - [v0.50.x](./kpanda/v0.50.0.md), [v0.49.0](./kpanda/v0.49.0.md), [v0.48.x](./kpanda/v0.48.0.md), [v0.47.x](./kpanda/v0.47.0.md)
-    - [v0.46.x](./kpanda/v0.46.0.md), [v0.45.0](./kpanda/v0.45.0.md), [v0.44.0](./kpanda/v0.44.0.md), [v0.43.x](./kpanda/v0.43.0.md)
-    - [v0.42.x](./kpanda/v0.42.0.md), [v0.41.0](./kpanda/v0.41.0.md), [v0.40.x](./kpanda/v0.40.0.md), [v0.39.x](./kpanda/v0.39.0.md)
-    - [v0.38.0](./kpanda/v0.38.0.md), [v0.37.0](./kpanda/v0.37.0.md), [v0.34.0](./kpanda/v0.34.0.md), [v0.33.x](./kpanda/v0.33.0.md)
+    - [v0.52.0](./kpanda/v0.52.0.md), [v0.50.x](./kpanda/v0.50.0.md), [v0.49.0](./kpanda/v0.49.0.md), [v0.48.x](./kpanda/v0.48.0.md)
+    - [v0.47.x](./kpanda/v0.47.0.md), [v0.46.x](./kpanda/v0.46.0.md), [v0.45.0](./kpanda/v0.45.0.md), [v0.44.0](./kpanda/v0.44.0.md)
+    - [v0.43.x](./kpanda/v0.43.0.md), [v0.42.x](./kpanda/v0.42.0.md), [v0.41.0](./kpanda/v0.41.0.md), [v0.40.x](./kpanda/v0.40.0.md)
+    - [v0.39.x](./kpanda/v0.39.0.md), [v0.38.0](./kpanda/v0.38.0.md), [v0.37.0](./kpanda/v0.37.0.md), [v0.34.0](./kpanda/v0.34.0.md)
 
 -   :material-cloud-check:{ .lg .middle } __多云编排 OpenAPI__
 
@@ -66,10 +66,10 @@ hide:
 
     ---
 
-    - [v0.41.0](./insight/v0.41.0.md), [v0.40.x](./insight/v0.40.0.md), [v0.39.x](./insight/v0.39.0.md), [v0.38.x](./insight/v0.38.0.md)
-    - [v0.37.x](./insight/v0.37.0.md), [v0.36.x](./insight/v0.36.0.md), [v0.35.x](./insight/v0.35.0.md), [v0.34.x](./insight/v0.34.0.md)
-    - [v0.33.1](./insight/v0.33.1.md), [v0.32.x](./insight/v0.32.6.md), [v0.31.x](./insight/v0.31.3.md), [v0.28.0](./insight/v0.28.0.md)
-    - [v0.27.x](./insight/v0.27.0.md), [v0.26.0](./insight/v0.26.0.md), [v0.25.2](./insight/v0.25.2.md), [v0.24.0](./insight/v0.24.0.md)
+    - [v1.46.0](./insight/v1.46.0.md), [v0.41.0](./insight/v0.41.0.md), [v0.40.x](./insight/v0.40.0.md), [v0.39.x](./insight/v0.39.0.md)
+    - [v0.38.x](./insight/v0.38.0.md), [v0.37.x](./insight/v0.37.0.md), [v0.36.x](./insight/v0.36.0.md), [v0.35.x](./insight/v0.35.0.md)
+    - [v0.34.x](./insight/v0.34.0.md), [v0.33.1](./insight/v0.33.1.md), [v0.32.x](./insight/v0.32.6.md), [v0.31.x](./insight/v0.31.3.md)
+    - [v0.28.0](./insight/v0.28.0.md), [v0.27.x](./insight/v0.27.0.md), [v0.26.0](./insight/v0.26.0.md), [v0.25.2](./insight/v0.25.2.md)
 
 -   :material-engine:{ .lg .middle } __微服务引擎 OpenAPI__
 
@@ -105,7 +105,7 @@ hide:
 
     ---
 
-    - [v0.32.0](./baize/v0.32.0.md), [v0.31.x](./baize/v0.31.0.md), [v0.30.0](./baize/v0.30.0.md), [v0.29.x](./baize/v0.29.1.md)
+    - [v0.32.x](./baize/v0.32.0.md), [v0.31.x](./baize/v0.31.0.md), [v0.30.0](./baize/v0.30.0.md), [v0.29.x](./baize/v0.29.1.md)
     - [v0.28.0](./baize/v0.28.0.md), [v0.27.x](./baize/v0.27.0.md), [v0.26.0](./baize/v0.26.0.md), [v0.111.2](./baize/v0.111.2.md)
 
 -   :octicons-ai-model-24:{ .lg .middle } __大模型服务 OpenAPI__
@@ -118,19 +118,19 @@ hide:
 
     ---
 
-    - [v0.18.0](./zestu/v0.18.0.md), [v0.17.0](./zestu/v0.17.0.md), [v0.16.0](./zestu/v0.16.0.md), [v0.15.0](./zestu/v0.15.0.md)
-    - [v0.14.0](./zestu/v0.14.0.md), [v0.13.x](./zestu/v0.13.0.md), [v0.12.0](./zestu/v0.12.0.md), [v0.11.0](./zestu/v0.11.0.md)
-    - [v0.10.x](./zestu/v0.10.0.md), [v0.9.0](./zestu/v0.9.0.md), [v0.8.0](./zestu/v0.8.0.md), [v0.7.0](./zestu/v0.7.0.md)
-    - [v0.5.5](./zestu/v0.5.5.md)
+    - [v0.19.0](./zestu/v0.19.0.md), [v0.18.0](./zestu/v0.18.0.md), [v0.17.0](./zestu/v0.17.0.md), [v0.16.0](./zestu/v0.16.0.md)
+    - [v0.15.0](./zestu/v0.15.0.md), [v0.14.0](./zestu/v0.14.0.md), [v0.13.x](./zestu/v0.13.0.md), [v0.12.0](./zestu/v0.12.0.md)
+    - [v0.11.0](./zestu/v0.11.0.md), [v0.10.x](./zestu/v0.10.0.md), [v0.9.0](./zestu/v0.9.0.md), [v0.8.0](./zestu/v0.8.0.md)
+    - [v0.7.0](./zestu/v0.7.0.md), [v0.5.5](./zestu/v0.5.5.md)
 
 -   :fontawesome-solid-user-group:{ .lg .middle } __全局管理 OpenAPI__
 
     ---
 
-    - [v0.51.1](./ghippo/v0.51.1.md), [v0.50.1](./ghippo/v0.50.1.md), [v0.49.x](./ghippo/v0.49.0.md), [v0.48.x](./ghippo/v0.48.0.md)
-    - [v0.46.0](./ghippo/v0.46.0.md), [v0.45.x](./ghippo/v0.45.0.md), [v0.43.0](./ghippo/v0.43.0.md), [v0.42.2](./ghippo/v0.42.2.md)
-    - [v0.41.3](./ghippo/v0.41.3.md), [v0.40.x](./ghippo/v0.40.0.md), [v0.37.0](./ghippo/v0.37.0.md), [v0.36.0](./ghippo/v0.36.0.md)
-    - [v0.35.x](./ghippo/v0.35.0.md), [v0.34.0](./ghippo/v0.34.0.md), [v0.33.0](./ghippo/v0.33.0.md), [v0.31.0](./ghippo/v0.31.0.md)
+    - [v1.52.0](./ghippo/v1.52.0.md), [v0.51.1](./ghippo/v0.51.1.md), [v0.50.1](./ghippo/v0.50.1.md), [v0.49.x](./ghippo/v0.49.0.md)
+    - [v0.48.x](./ghippo/v0.48.0.md), [v0.46.0](./ghippo/v0.46.0.md), [v0.45.x](./ghippo/v0.45.0.md), [v0.43.0](./ghippo/v0.43.0.md)
+    - [v0.42.2](./ghippo/v0.42.2.md), [v0.41.3](./ghippo/v0.41.3.md), [v0.40.x](./ghippo/v0.40.0.md), [v0.37.0](./ghippo/v0.37.0.md)
+    - [v0.36.0](./ghippo/v0.36.0.md), [v0.35.x](./ghippo/v0.35.0.md), [v0.34.0](./ghippo/v0.34.0.md), [v0.33.0](./ghippo/v0.33.0.md)
 
 -   :material-cog:{ .lg .middle } __运营管理 OpenAPI__
 
@@ -144,28 +144,11 @@ hide:
 
     - [v0.17.x](./leopard/v0.17.0.md), [v0.16.0](./leopard/v0.16.0.md), [v0.15.0](./leopard/v0.15.0.md), [v0.14.0](./leopard/v0.14.0.md)
 
--   :material-middleware:{ .lg .middle } __中间件 OpenAPI 之一__
+-   :material-middleware:{ .lg .middle } __中间件 OpenAPI__
 
     ---
 
     [:octicons-arrow-right-24: 中间件 OpenAPI 文档索引](./midware.md)
-
-    - 搜索服务：[Elasticsearch](./mcamel/elasticsearch/elasticsearch-v0.30.0.md)
-    - 消息队列：[Kafka](./mcamel/kafka/kafka-v0.32.0.md),
-      [RabbitMQ](./mcamel/rabbitmq/rabbitmq-v0.35.0.md),
-      [RocketMQ](./mcamel/rocketmq/rocketmq-v0.20.0.md)
-
--   :material-middleware:{ .lg .middle } __中间件 OpenAPI 之二__
-
-    ---
-
-    [:octicons-arrow-right-24: 中间件 OpenAPI 文档索引](./midware.md)
-
-    - 对象存储：[MinIO](./mcamel/minio/minio-v0.27.0.md)
-    - 数据库：[MongoDB](./mcamel/mongodb/mongodb-v0.21.0.md),
-      [MySQL](./mcamel/mysql/mysql-v0.32.0.md),
-      [PostgreSQL](./mcamel/postgresql/postgresql-v0.23.0.md),
-      [Redis](./mcamel/redis/redis-v0.32.0.md)
 
 </div>
 
