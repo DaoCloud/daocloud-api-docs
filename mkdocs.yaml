@@ -70,6 +70,10 @@ theme:
     logo: logo
     repo: fontawesome/brands/github
 
+# Hooks (appended after plugins, so they see the final generated HTML)
+hooks:
+  - scripts/fix_swagger_iframe_race.py
+
 # Plugins
 plugins:
   - search:
