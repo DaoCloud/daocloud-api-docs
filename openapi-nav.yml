@@ -196,10 +196,11 @@ nav:
                     - v0.6.0: openapi/spidernet/v0.6.0.md
                     - v0.5.0: openapi/spidernet/v0.5.0.md
             - 虚拟机 OpenAPI:
+                - v0.22.0: openapi/virtnest/v0.22.0.md
                 - v0.21.0: openapi/virtnest/v0.21.0.md
                 - v0.20.0: openapi/virtnest/v0.20.0.md
-                - v0.19.0: openapi/virtnest/v0.19.0.md
                 - 早期版本:
+                    - v0.19.0: openapi/virtnest/v0.19.0.md
                     - v0.18.x:
                         - v0.18.1: openapi/virtnest/v0.18.1.md
                         - v0.18.0: openapi/virtnest/v0.18.0.md
@@ -726,14 +727,17 @@ nav:
                         - v0.1.2: openapi/mcamel/seaweedfs/seaweedfs-v0.1.2.md
         - 云原生 AI:
             - AI Lab OpenAPI:
+                - v0.33.x:
+                    - v0.33.2: openapi/baize/v0.33.2.md
+                    - v0.33.0: openapi/baize/v0.33.0.md
                 - v0.32.x:
                     - v0.32.1: openapi/baize/v0.32.1.md
                     - v0.32.0: openapi/baize/v0.32.0.md
                 - v0.31.x:
                     - v0.31.1: openapi/baize/v0.31.1.md
                     - v0.31.0: openapi/baize/v0.31.0.md
-                - v0.30.0: openapi/baize/v0.30.0.md
                 - 早期版本:
+                    - v0.30.0: openapi/baize/v0.30.0.md
                     - v0.29.x:
                         - v0.29.3: openapi/baize/v0.29.3.md
                         - v0.29.2: openapi/baize/v0.29.2.md
@@ -751,7 +755,7 @@ nav:
                     - v0.16.1: openapi/hydra/v0.16.1.md
                     - v0.16.0: openapi/hydra/v0.16.0.md
                 - v0.15.2: openapi/hydra/v0.15.2.md
-            - 算力云 OpenAPI:
+            - 算力管理 OpenAPI:
                 - v0.19.0: openapi/zestu/v0.19.0.md
                 - v0.18.0: openapi/zestu/v0.18.0.md
                 - v0.17.0: openapi/zestu/v0.17.0.md
