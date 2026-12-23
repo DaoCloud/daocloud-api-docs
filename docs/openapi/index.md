@@ -143,7 +143,7 @@ hide:
 
     ---
 
-    - [v0.17.x](./leopard/v0.17.0.md), [v0.16.0](./leopard/v0.16.0.md), [v0.15.0](./leopard/v0.15.0.md), [v0.14.0](./leopard/v0.14.0.md)
+    - [v0.20.x](./leopard/v0.20.0.md), [v0.19.0](./leopard/v0.19.0.md), [v0.18.0](./leopard/v0.18.0.md)
 
 -   :material-middleware:{ .lg .middle } __中间件 OpenAPI__
 
