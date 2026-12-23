@@ -57,10 +57,10 @@ hide:
 
     ---
 
-    - [v0.21.0](./virtnest/v0.21.0.md), [v0.20.0](./virtnest/v0.20.0.md), [v0.19.0](./virtnest/v0.19.0.md), [v0.18.x](./virtnest/v0.18.0.md)
-    - [v0.17.0](./virtnest/v0.17.0.md), [v0.16.0](./virtnest/v0.16.0.md), [v0.15.0](./virtnest/v0.15.0.md), [v0.13.0](./virtnest/v0.13.0.md)
-    - [v0.12.0](./virtnest/v0.12.0.md), [v0.9.0](./virtnest/v0.9.0.md), [v0.8.x](./virtnest/v0.8.0.md), [v0.7.x](./virtnest/v0.7.0.md)
-    - [v0.6.0](./virtnest/v0.6.0.md)
+    - [v0.22.0](./virtnest/v0.22.0.md), [v0.21.0](./virtnest/v0.21.0.md), [v0.20.0](./virtnest/v0.20.0.md), [v0.19.0](./virtnest/v0.19.0.md)
+    - [v0.18.x](./virtnest/v0.18.0.md), [v0.17.0](./virtnest/v0.17.0.md), [v0.16.0](./virtnest/v0.16.0.md), [v0.15.0](./virtnest/v0.15.0.md)
+    - [v0.13.0](./virtnest/v0.13.0.md), [v0.12.0](./virtnest/v0.12.0.md), [v0.9.0](./virtnest/v0.9.0.md), [v0.8.x](./virtnest/v0.8.0.md)
+    - [v0.7.x](./virtnest/v0.7.0.md), [v0.6.0](./virtnest/v0.6.0.md)
 
 -   :material-monitor-dashboard:{ .lg .middle } __可观测性 OpenAPI__
 
@@ -105,8 +105,9 @@ hide:
 
     ---
 
-    - [v0.32.x](./baize/v0.32.0.md), [v0.31.x](./baize/v0.31.0.md), [v0.30.0](./baize/v0.30.0.md), [v0.29.x](./baize/v0.29.1.md)
-    - [v0.28.0](./baize/v0.28.0.md), [v0.27.x](./baize/v0.27.0.md), [v0.26.0](./baize/v0.26.0.md), [v0.111.2](./baize/v0.111.2.md)
+    - [v0.33.x](./baize/v0.33.0.md), [v0.32.x](./baize/v0.32.0.md), [v0.31.x](./baize/v0.31.0.md), [v0.30.0](./baize/v0.30.0.md)
+    - [v0.29.x](./baize/v0.29.1.md), [v0.28.0](./baize/v0.28.0.md), [v0.27.x](./baize/v0.27.0.md), [v0.26.0](./baize/v0.26.0.md)
+    - [v0.111.2](./baize/v0.111.2.md), [v0.107.4](./baize/v0.107.4.md)
 
 -   :octicons-ai-model-24:{ .lg .middle } __大模型服务 OpenAPI__
 
@@ -114,7 +115,7 @@ hide:
 
     - [v0.17.0](./hydra/v0.17.0.md), [v0.16.x](./hydra/v0.16.0.md), [v0.15.2](./hydra/v0.15.2.md)
 
--   :computer:{ .lg .middle } __算力云 OpenAPI__
+-   :computer:{ .lg .middle } __算力管理 OpenAPI__
 
     ---
 
