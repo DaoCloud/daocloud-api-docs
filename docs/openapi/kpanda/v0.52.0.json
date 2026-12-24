@@ -28903,7 +28903,7 @@
       "properties": {
         "modelName": {
           "type": "string",
-          "title": "gpu model\ne.g. NVIDIA A800 80GB PCIe"
+          "title": "gpu model\ne.g. GPU-MODEL-A"
         },
         "device": {
           "type": "string",
@@ -29007,7 +29007,7 @@
           "items": {
             "type": "string"
           },
-          "description": "products are the node.kpanda.io/gpu-product label values of the Ready nodes of this type,\ne.g. NVIDIA-H100-80GB-HBM3. Runtime only, empty without product_key."
+          "description": "products are the node.kpanda.io/gpu-product label values of the Ready nodes of this type,\ne.g. GPU-PRODUCT-A. Runtime only, empty without product_key."
         },
         "vendor": {
           "type": "string",

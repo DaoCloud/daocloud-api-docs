@@ -139,12 +139,6 @@ hide:
 
     - [v0.13.0](./gmagpie/v0.13.0.md)
 
--   :material-cog:{ .lg .middle } __费用中心 OpenAPI__
-
-    ---
-
-    - [v0.20.x](./leopard/v0.20.0.md), [v0.19.0](./leopard/v0.19.0.md), [v0.18.0](./leopard/v0.18.0.md)
-
 -   :material-middleware:{ .lg .middle } __中间件 OpenAPI__
 
     ---

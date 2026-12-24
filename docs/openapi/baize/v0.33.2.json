@@ -10082,7 +10082,7 @@
         },
         "value": {
           "type": "string",
-          "title": "The name of the resource affinity.\nFor HAMI_VGPU, the name is the GPU card name, eg: NVIDIA-NVIDIA A800 80GB PCIe"
+          "title": "The name of the resource affinity.\nFor HAMI_VGPU, the name is the GPU card name, eg: GPU-MODEL-A"
         }
       }
     },
@@ -11279,7 +11279,7 @@
       "properties": {
         "displayName": {
           "type": "string",
-          "title": "推荐展示标题（单卡型如 \"NVIDIA A100\" / \"Ascend 910B3\"，混卡池如 \"NVIDIA (A100 / Tesla-T4)\"）"
+          "title": "推荐展示标题（单卡型如 \"GPU-MODEL-A\" / \"Ascend 910B3\"，混卡池如 \"GPU-VENDOR (GPU-MODEL-A / GPU-MODEL-B)\"）"
         },
         "modelScoped": {
           "type": "boolean",

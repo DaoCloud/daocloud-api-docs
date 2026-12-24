@@ -1,7 +1,7 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "算力云",
+    "title": "算力管理",
     "version": "v0.17.0"
   },
   "tags": [
