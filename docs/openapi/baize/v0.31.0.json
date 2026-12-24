@@ -9021,7 +9021,7 @@
         },
         "value": {
           "type": "string",
-          "title": "The name of the resource affinity.\nFor HAMI_VGPU, the name is the GPU card name, eg: NVIDIA-NVIDIA A800 80GB PCIe"
+          "title": "The name of the resource affinity.\nFor HAMI_VGPU, the name is the GPU card name, eg: GPU-MODEL-A"
         }
       }
     },

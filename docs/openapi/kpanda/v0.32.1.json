@@ -26406,7 +26406,7 @@
       "properties": {
         "modelName": {
           "type": "string",
-          "title": "gpu model\ne.g. NVIDIA A800 80GB PCIe"
+          "title": "gpu model\ne.g. GPU-MODEL-A"
         },
         "device": {
           "type": "string",
