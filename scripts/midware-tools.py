@@ -15,7 +15,7 @@ docs/openapi/midware.md 是「中间件 OpenAPI 文档」索引页，用 materia
 
 版本数据来源是 docs/openapi/mcamel/<组件>/*.md（如 mcamel/elasticsearch/elasticsearch-v0.29.0.md）。
 每发一版中间件，就往对应目录加一对 vX.Y.Z.md + vX.Y.Z.json，然后跑本脚本把卡片刷新成最新的 16 个版本。
-仓库现在的中间件组件：elasticsearch / kafka / minio / mongodb / mysql / postgresql / rabbitmq /
+仓库现在的中间件组件：elasticsearch / kafka / mongodb / mysql / postgresql / rabbitmq /
 redis / rocketmq / seaweedfs。属于**人工运行的工具**，CI 不会执行它。
 
 【用法】
