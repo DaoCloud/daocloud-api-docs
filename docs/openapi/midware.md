@@ -27,15 +27,6 @@ hide:
     - [v0.24.x](mcamel/kafka/kafka-v0.24.0.md), [v0.22.0](mcamel/kafka/kafka-v0.22.0.md), [v0.21.0](mcamel/kafka/kafka-v0.21.0.md), [v0.19.0](mcamel/kafka/kafka-v0.19.0.md)
     - [v0.18.0](mcamel/kafka/kafka-v0.18.0.md), [v0.17.0](mcamel/kafka/kafka-v0.17.0.md), [v0.16.0](mcamel/kafka/kafka-v0.16.0.md), [v0.15.0](mcamel/kafka/kafka-v0.15.0.md)
 
--   :material-database:{ .lg .middle } __MinIO OpenAPI__
-
-    ---
-
-    - [v0.27.0](mcamel/minio/minio-v0.27.0.md), [v0.26.0](mcamel/minio/minio-v0.26.0.md), [v0.25.0](mcamel/minio/minio-v0.25.0.md), [v0.24.0](mcamel/minio/minio-v0.24.0.md)
-    - [v0.23.x](mcamel/minio/minio-v0.23.0.md), [v0.22.0](mcamel/minio/minio-v0.22.0.md), [v0.21.x](mcamel/minio/minio-v0.21.0.md), [v0.20.0](mcamel/minio/minio-v0.20.0.md)
-    - [v0.19.0](mcamel/minio/minio-v0.19.0.md), [v0.18.x](mcamel/minio/minio-v0.18.0.md), [v0.16.0](mcamel/minio/minio-v0.16.0.md), [v0.15.0](mcamel/minio/minio-v0.15.0.md)
-    - [v0.13.0](mcamel/minio/minio-v0.13.0.md), [v0.12.0](mcamel/minio/minio-v0.12.0.md), [v0.11.0](mcamel/minio/minio-v0.11.0.md), [v0.10.0](mcamel/minio/minio-v0.10.0.md)
-
 -   :simple-mongodb:{ .lg .middle } __MongoDB OpenAPI__
 
     ---
