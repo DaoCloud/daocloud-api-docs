@@ -13,7 +13,7 @@
     "title": "Baize swagger api docs",
     "version": "v1alpha1"
   },
-  "host": "demo-dev.daocloud.io",
+  "host": "<your-api-host>",
   "paths": {
     "/apis/baize.io/v1alpha1/clusters": {
       "get": {

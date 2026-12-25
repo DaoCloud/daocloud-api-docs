@@ -12219,7 +12219,7 @@
           },
           {
             "name": "repo",
-            "description": "the url of helm chart repo,like: https://release-ci.daocloud.io/chartrepo/demo",
+            "description": "the url of helm chart repo,like: https://<your-image-registry>/chartrepo/demo",
             "in": "query",
             "required": false,
             "type": "string"

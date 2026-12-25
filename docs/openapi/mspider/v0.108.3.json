@@ -13,7 +13,7 @@
     "title": "MSpider swagger api docs",
     "version": "v3alpha1"
   },
-  "host": "demo-dev.daocloud.io",
+  "host": "<your-api-host>",
   "paths": {
     "/apis/mcpc.mspider.io/v3alpha1/istio-resources/{type}/type-value": {
       "get": {
@@ -10579,7 +10579,7 @@
           "$ref": "#/definitions/TrafficPassRuleDirection"
         },
         "ipRange": {
-          "title": "IP CIDR, e.g: 10.64.24.0/21",
+          "title": "IP CIDR, e.g: <your-cidr>",
           "$ref": "#/definitions/TrafficPassRuleIPRange"
         },
         "matchType": {

@@ -13,7 +13,7 @@
     "title": "AI Lab",
     "version": "v0.26.0"
   },
-  "host": "demo-dev.daocloud.io",
+  "host": "<your-api-host>",
   "paths": {
     "/apis/baize.io/v1alpha1/clusters": {
       "get": {
@@ -4220,7 +4220,7 @@
                 },
                 "uiBaseUrl": {
                   "type": "string",
-                  "title": "label studio 需要手动指定 UI 的地址信息，所以需要前端传递。\n前端直接传递当前页面的 URL，不包括 path，比如 https://10.20.100.201"
+                  "title": "label studio 需要手动指定 UI 的地址信息，所以需要前端传递。\n前端直接传递当前页面的 URL，不包括 path，比如 https://<your-ui-host>"
                 }
               }
             }
@@ -6378,7 +6378,7 @@
           },
           {
             "type": "string",
-            "description": "Image is the full image reference (e.g., \"nginx:latest\" or \"10.5.10.120/docker.io/library/nginx:latest\").",
+            "description": "Image is the full image reference (e.g., \"nginx:latest\" or \"<your-registry-host>/docker.io/library/nginx:latest\").",
             "name": "image",
             "in": "query"
           }
@@ -7642,7 +7642,7 @@
         },
         "username": {
           "type": "string",
-          "title": "用户名，类似 user@gpu-cluster.kebe.kebe-dev"
+          "title": "用户名，类似 user@gpu-cluster.<domain>"
         }
       }
     },
@@ -10695,7 +10695,7 @@
         },
         "name": {
           "type": "string",
-          "title": "如果是nvidia gpu，则name为：kpanda_gpu_pod_utilization, see: https://gitlab.daocloud.cn/ndx/engineering/kpanda/-/blob/master/docs/design/metrics/gpu-metrics.md\ncpu为: cpu\n内存为：memory"
+          "title": "如果是nvidia gpu，则name为：kpanda_gpu_pod_utilization, see: https://<your-gitlab-host>/<group>/<repo>/-/blob/main/docs/design/metrics/gpu-metrics.md\ncpu为: cpu\n内存为：memory"
         },
         "utilizationPercentage": {
           "type": "integer",
@@ -11476,7 +11476,7 @@
       }
     },
     "v1alpha1Repository": {
-      "description": "Repository is the name of a image, for example,\nthe `nginx` part for `dockhub.io/library/nginx@sha256:706446e9`\nNote the repository name can have multiple segments in path.\nfor example: for the image `release-ci.daocloud.io/docker.io/library/a/b/c:latest`\nthe repository name will be `library/a/b/c`.",
+      "description": "Repository is the name of a image, for example,\nthe `nginx` part for `dockhub.io/library/nginx@sha256:706446e9`\nNote the repository name can have multiple segments in path.\nfor example: for the image `<your-image-registry>/docker.io/library/a/b/c:latest`\nthe repository name will be `library/a/b/c`.",
       "type": "object",
       "properties": {
         "name": {

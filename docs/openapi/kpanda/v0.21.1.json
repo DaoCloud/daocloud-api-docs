@@ -25574,14 +25574,14 @@
           "items": {
             "type": "string"
           },
-          "title": "An obvious use case is allowing insecure-registry access to self hosted registries.\nCan be ipaddress and domain_name.\nexample define mirror.registry.io or 172.19.16.11:5000\nset \"name\": \"url\". insecure url must be started http://\nPort number is also needed if the default HTTPS port is not used.\n# containerd_insecure_registries:\n#   \"localhost\": \"http://127.0.0.1\"\n#   \"172.19.16.11:5000\": \"http://172.19.16.11:5000\""
+          "title": "An obvious use case is allowing insecure-registry access to self hosted registries.\nCan be ipaddress and domain_name.\nexample define mirror.registry.io or <your-registry-ip>:5000\nset \"name\": \"url\". insecure url must be started http://\nPort number is also needed if the default HTTPS port is not used.\n# containerd_insecure_registries:\n#   \"localhost\": \"http://127.0.0.1\"\n#   \"<your-registry-ip>:5000\": \"http://<your-registry-ip>:5000\""
         },
         "dockerInsecureRegistries": {
           "type": "array",
           "items": {
             "type": "string"
           },
-          "title": "An obvious use case is allowing insecure-registry access to self hosted registries.\nCan be ipaddress and domain_name.\nexample define 172.19.16.11 or mirror.registry.io\n# docker_insecure_registries:\n#   - mirror.registry.io\n#   - 172.19.16.11"
+          "title": "An obvious use case is allowing insecure-registry access to self hosted registries.\nCan be ipaddress and domain_name.\nexample define <your-registry-ip> or mirror.registry.io\n# docker_insecure_registries:\n#   - mirror.registry.io\n#   - <your-registry-ip>"
         },
         "yumRepos": {
           "type": "array",
@@ -27850,14 +27850,14 @@
           "items": {
             "type": "string"
           },
-          "title": "An obvious use case is allowing insecure-registry access to self hosted registries.\nCan be ipaddress and domain_name.\nexample define mirror.registry.io or 172.19.16.11:5000\nset \"name\": \"url\". insecure url must be started http://\nPort number is also needed if the default HTTPS port is not used.\n# containerd_insecure_registries:\n#   \"localhost\": \"http://127.0.0.1\"\n#   \"172.19.16.11:5000\": \"http://172.19.16.11:5000\""
+          "title": "An obvious use case is allowing insecure-registry access to self hosted registries.\nCan be ipaddress and domain_name.\nexample define mirror.registry.io or <your-registry-ip>:5000\nset \"name\": \"url\". insecure url must be started http://\nPort number is also needed if the default HTTPS port is not used.\n# containerd_insecure_registries:\n#   \"localhost\": \"http://127.0.0.1\"\n#   \"<your-registry-ip>:5000\": \"http://<your-registry-ip>:5000\""
         },
         "dockerInsecureRegistries": {
           "type": "array",
           "items": {
             "type": "string"
           },
-          "title": "An obvious use case is allowing insecure-registry access to self hosted registries.\nCan be ipaddress and domain_name.\nexample define 172.19.16.11 or mirror.registry.io\n# docker_insecure_registries:\n#   - mirror.registry.io\n#   - 172.19.16.11"
+          "title": "An obvious use case is allowing insecure-registry access to self hosted registries.\nCan be ipaddress and domain_name.\nexample define <your-registry-ip> or mirror.registry.io\n# docker_insecure_registries:\n#   - mirror.registry.io\n#   - <your-registry-ip>"
         },
         "yumRepos": {
           "type": "array",

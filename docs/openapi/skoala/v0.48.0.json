@@ -6292,7 +6292,7 @@
           },
           {
             "name": "tokenServer",
-            "description": "token server id，格式比如为 10.64.1.158@8722",
+            "description": "token server id，格式比如为 <your-server-ip>@<port>",
             "in": "path",
             "required": true,
             "type": "string"
@@ -30762,7 +30762,7 @@
         "NotReady"
       ],
       "default": "Waiting",
-      "title": "- Waiting: 详细描述：https://dwiki.daocloud.io/pages/viewpage.action?pageId=104417296"
+      "title": "- Waiting: 详细描述：https://<your-wiki-host>/pages/viewpage.action?pageId=104417296"
     },
     "v1alpha1GetSentinelDashGrafanaRes": {
       "type": "object",
@@ -30861,7 +30861,7 @@
         "NotReady"
       ],
       "default": "Waiting",
-      "title": "- Waiting: 详细描述：https://dwiki.daocloud.io/pages/viewpage.action?pageId=104417296"
+      "title": "- Waiting: 详细描述：https://<your-wiki-host>/pages/viewpage.action?pageId=104417296"
     },
     "v1alpha1GetServiceAPIRes": {
       "type": "object",
