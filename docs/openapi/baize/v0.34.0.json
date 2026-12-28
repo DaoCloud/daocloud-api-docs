@@ -12937,7 +12937,7 @@
         },
         "name": {
           "type": "string",
-          "title": "如果是nvidia gpu，则name为：kpanda_gpu_pod_utilization, see: https://gitlab.daocloud.cn/ndx/engineering/kpanda/-/blob/master/docs/design/metrics/gpu-metrics.md\ncpu为: cpu\n内存为：memory"
+          "title": "如果是nvidia gpu，则name为：kpanda_gpu_pod_utilization，详见 https://docs.daocloud.io/kpanda/user-guide/gpu/integrate_heterogeneous_gpu/\ncpu为: cpu\n内存为：memory"
         },
         "utilizationPercentage": {
           "type": "integer",

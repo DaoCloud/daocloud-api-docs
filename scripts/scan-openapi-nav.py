@@ -31,8 +31,7 @@ scan-openapi-nav.py — 巡检 openapi-nav.yml 与 docs/openapi/ 的一致性
     - 找引用靠的是对 nav 文件做**文本正则**扫描（`openapi/....md`），并不解析 YAML。
       所以只有 `openapi/xxx.md` 这种裸相对路径写法能被识别（当前 nav 就是这么写的）；
       一旦有人改成别的写法（带引号、省略 openapi/ 前缀等），这里会静默漏掉。
-    - 「未挂载」只作提示。有些页面是**故意不挂**的，例如 openapi/api-doc-flow.md，
-      以及 baize / leopard / skoala / zestu 下个别尚未整理进导航的版本，不要一看到就无脑补挂。
+    - 「未挂载」只作提示。有些页面是**故意不挂**的，例如 openapi/api-doc-flow.md。
     - 统计「已挂载」用的是 paths 全量（含重复），「唯一路径数」才是去重后的数字。
 """
 import re

@@ -115,15 +115,6 @@ hide:
 
     - [v0.17.0](./hydra/v0.17.0.md), [v0.16.x](./hydra/v0.16.0.md), [v0.15.2](./hydra/v0.15.2.md)
 
--   :computer:{ .lg .middle } __算力管理 OpenAPI__
-
-    ---
-
-    - [v0.19.0](./zestu/v0.19.0.md), [v0.18.0](./zestu/v0.18.0.md), [v0.17.0](./zestu/v0.17.0.md), [v0.16.0](./zestu/v0.16.0.md)
-    - [v0.15.0](./zestu/v0.15.0.md), [v0.14.0](./zestu/v0.14.0.md), [v0.13.x](./zestu/v0.13.0.md), [v0.12.0](./zestu/v0.12.0.md)
-    - [v0.11.0](./zestu/v0.11.0.md), [v0.10.x](./zestu/v0.10.0.md), [v0.9.0](./zestu/v0.9.0.md), [v0.8.0](./zestu/v0.8.0.md)
-    - [v0.7.0](./zestu/v0.7.0.md), [v0.5.5](./zestu/v0.5.5.md)
-
 -   :fontawesome-solid-user-group:{ .lg .middle } __全局管理 OpenAPI__
 
     ---
