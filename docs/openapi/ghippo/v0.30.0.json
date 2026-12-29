@@ -8473,7 +8473,7 @@
         "DeleteRole",
         "UpdateRole",
         "CreateRole",
-        "AccountingAndBilling",
+        "AccountingAndUsage",
         "ReportManagement",
         "GetClient",
         "DeleteClient",

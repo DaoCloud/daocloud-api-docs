@@ -15457,7 +15457,7 @@
     },
     "v1alpha1Project": {
       "type": "object",
-      "title": "Project is the second segment of path of the image, for example\nthe `library` part for `dockhub.io/library/nginx@sha256:706446e9`",
+      "title": "Project is the second segment of path of the image, for example\nthe `library` part for `<your-image-registry>/library/nginx@sha256:706446e9`",
       "properties": {
         "name": {
           "description": "Name of project.",
