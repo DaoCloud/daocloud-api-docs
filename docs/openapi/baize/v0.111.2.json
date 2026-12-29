@@ -7508,7 +7508,7 @@
       ]
     },
     "v1alpha1Artifact": {
-      "description": "Artifact is corresponding to a digest in registry. For example\nthe `706446e9` part in `dockhub.io/library/nginx@sha256:706446e9` .\nNote a digest could have multiple tags, such as: `latest`, `v0.1`.",
+      "description": "Artifact is corresponding to a digest in registry. For example\nthe `706446e9` part in `<your-image-registry>/library/nginx@sha256:706446e9` .\nNote a digest could have multiple tags, such as: `latest`, `v0.1`.",
       "type": "object",
       "properties": {
         "creationTimestamp": {
@@ -9338,7 +9338,7 @@
     },
     "v1alpha1Project": {
       "type": "object",
-      "title": "Project is the second segment of path of the image, for example\nthe `library` part for `dockhub.io/library/nginx@sha256:706446e9`",
+      "title": "Project is the second segment of path of the image, for example\nthe `library` part for `<your-image-registry>/library/nginx@sha256:706446e9`",
       "properties": {
         "name": {
           "description": "Name of project.",
@@ -9618,7 +9618,7 @@
       }
     },
     "v1alpha1Repository": {
-      "description": "Repository is the name of a image, for example,\nthe `nginx` part for `dockhub.io/library/nginx@sha256:706446e9`\nNote the repository name can have multiple segments in path.\nfor example: for the image `<your-image-registry>/docker.io/library/a/b/c:latest`\nthe repository name will be `library/a/b/c`.",
+      "description": "Repository is the name of a image, for example,\nthe `nginx` part for `<your-image-registry>/library/nginx@sha256:706446e9`\nNote the repository name can have multiple segments in path.\nfor example: for the image `<your-image-registry>/docker.io/library/a/b/c:latest`\nthe repository name will be `library/a/b/c`.",
       "type": "object",
       "properties": {
         "name": {
