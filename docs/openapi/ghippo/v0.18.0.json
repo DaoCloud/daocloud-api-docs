@@ -8278,7 +8278,7 @@
         "DeleteRole",
         "UpdateRole",
         "CreateRole",
-        "AccountingAndUsage",
+        "AccountingAndBilling",
         "ReportManagement",
         "GetClient",
         "DeleteClient",
