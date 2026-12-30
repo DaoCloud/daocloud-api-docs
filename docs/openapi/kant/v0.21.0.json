@@ -23322,7 +23322,7 @@
         },
         "kubeedgeImageRepository": {
           "type": "string",
-          "title": "KubeEdgeImageRepository sets the image repository of KubeEdge, default value is docker.m.daocloud.io/kubeedge.\n+optional"
+          "title": "KubeEdgeImageRepository sets the image repository of KubeEdge, default value is docker.io/kubeedge.\n+optional"
         },
         "kantImageRepository": {
           "type": "string",
@@ -32258,7 +32258,7 @@
         },
         "kubeedgeImageRepository": {
           "type": "string",
-          "title": "KubeEdgeImageRepository sets the image repository of KubeEdge, default value is docker.m.daocloud.io/kubeedge.\n+optional"
+          "title": "KubeEdgeImageRepository sets the image repository of KubeEdge, default value is docker.io/kubeedge.\n+optional"
         },
         "kantImageRepository": {
           "type": "string",
