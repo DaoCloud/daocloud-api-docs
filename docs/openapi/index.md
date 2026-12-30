@@ -32,10 +32,10 @@ hide:
 
     ---
 
-    - [v0.23.0](./kairship/v0.23.0.md), [v0.22.0](./kairship/v0.22.0.md), [v0.21.x](./kairship/v0.21.0.md), [v0.20.x](./kairship/v0.20.0.md)
-    - [v0.19.0](./kairship/v0.19.0.md), [v0.18.0](./kairship/v0.18.0.md), [v0.17.0](./kairship/v0.17.0.md), [v0.16.0](./kairship/v0.16.0.md)
-    - [v0.15.0](./kairship/v0.15.0.md), [v0.14.0](./kairship/v0.14.0.md), [v0.13.x](./kairship/v0.13.0.md), [v0.12.0](./kairship/v0.12.0.md)
-    - [v0.11.x](./kairship/v0.11.0.md), [v0.10.x](./kairship/v0.10.0.md), [v0.9.0](./kairship/v0.9.0.md), [v0.8.0](./kairship/v0.8.0.md)
+    - [v1.26.1](./kairship/v1.26.1.md), [v0.23.0](./kairship/v0.23.0.md), [v0.22.0](./kairship/v0.22.0.md), [v0.21.x](./kairship/v0.21.0.md)
+    - [v0.20.x](./kairship/v0.20.0.md), [v0.19.0](./kairship/v0.19.0.md), [v0.18.0](./kairship/v0.18.0.md), [v0.17.0](./kairship/v0.17.0.md)
+    - [v0.16.0](./kairship/v0.16.0.md), [v0.15.0](./kairship/v0.15.0.md), [v0.14.0](./kairship/v0.14.0.md), [v0.13.x](./kairship/v0.13.0.md)
+    - [v0.12.0](./kairship/v0.12.0.md), [v0.11.x](./kairship/v0.11.0.md), [v0.10.x](./kairship/v0.10.0.md), [v0.9.0](./kairship/v0.9.0.md)
 
 -   :material-warehouse:{ .lg .middle } __镜像仓库 OpenAPI__
 
@@ -105,9 +105,9 @@ hide:
 
     ---
 
-    - [v0.33.x](./baize/v0.33.0.md), [v0.32.x](./baize/v0.32.0.md), [v0.31.x](./baize/v0.31.0.md), [v0.30.0](./baize/v0.30.0.md)
-    - [v0.29.x](./baize/v0.29.1.md), [v0.28.0](./baize/v0.28.0.md), [v0.27.x](./baize/v0.27.0.md), [v0.26.0](./baize/v0.26.0.md)
-    - [v0.111.2](./baize/v0.111.2.md), [v0.107.4](./baize/v0.107.4.md)
+    - [v0.34.x](./baize/v0.34.0.md), [v0.33.x](./baize/v0.33.0.md), [v0.32.x](./baize/v0.32.0.md), [v0.31.x](./baize/v0.31.0.md)
+    - [v0.30.0](./baize/v0.30.0.md), [v0.29.x](./baize/v0.29.1.md), [v0.28.0](./baize/v0.28.0.md), [v0.27.x](./baize/v0.27.0.md)
+    - [v0.26.0](./baize/v0.26.0.md), [v0.111.2](./baize/v0.111.2.md), [v0.107.4](./baize/v0.107.4.md)
 
 -   :octicons-ai-model-24:{ .lg .middle } __大模型服务 OpenAPI__
 
