@@ -2024,7 +2024,7 @@
           },
           {
             "type": "boolean",
-            "description": "\u662f\u5426\u5c55\u793a\u516c\u5171\u6a21\u578b\u7528\u91cf\u8ba1\u4ef7\u53c2\u6570\uff08\u6a21\u62df\u53e3\u5f84\uff09\nbool show_public_model_price = 3;\n\u662f\u5426\u5c55\u793a\u6a21\u578b\u90e8\u7f72\u4fe1\u606f",
+            "description": "\u662f\u5426\u5c55\u793a\u6a21\u578b\u90e8\u7f72\u6a21\u677f\u4fe1\u606f",
             "name": "showDeployTemplate",
             "in": "query"
           },
