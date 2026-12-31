@@ -776,7 +776,7 @@
           },
           {
             "type": "boolean",
-            "description": "\u662f\u5426\u5c55\u793a\u516c\u5171\u6a21\u578b\u4ef7\u683c",
+            "description": "\u662f\u5426\u5c55\u793a\u516c\u5171\u6a21\u578b\u7528\u91cf\u8ba1\u4ef7\u53c2\u6570\uff08\u6a21\u62df\u53e3\u5f84\uff09",
             "name": "showPublicModelPrice",
             "in": "query"
           }
@@ -7982,19 +7982,19 @@
       "properties": {
         "cachedPerKTokens": {
           "type": "string",
-          "title": "\u7f13\u5b58\u547d\u4e2d\u65f6\u6bcf 1k \u4e2a token \u7684\u4ef7\u683c\uff0c\u5355\u4f4d\u5143\u3002"
+          "title": "\u7f13\u5b58\u547d\u4e2d\u65f6\u6bcf 1k \u4e2a token \u7684\u6a21\u62df\u8ba1\u4ef7\u53c2\u6570\uff0c\u5355\u4f4d\u5143\u3002"
         },
         "inputPerKTokens": {
           "type": "string",
-          "title": "\u8f93\u5165\u6bcf 1k \u4e2a token \u7684\u4ef7\u683c\uff0c\u5355\u4f4d\u5143\u3002"
+          "title": "\u8f93\u5165\u6bcf 1k \u4e2a token \u7684\u6a21\u62df\u8ba1\u4ef7\u53c2\u6570\uff0c\u5355\u4f4d\u5143\u3002"
         },
         "outputPerKTokens": {
           "type": "string",
-          "title": "\u8f93\u51fa\u6bcf 1k \u4e2a token \u7684\u4ef7\u683c\uff0c\u5355\u4f4d\u5143\u3002"
+          "title": "\u8f93\u51fa\u6bcf 1k \u4e2a token \u7684\u6a21\u62df\u8ba1\u4ef7\u53c2\u6570\uff0c\u5355\u4f4d\u5143\u3002"
         },
         "perImage": {
           "type": "string",
-          "title": "\u6bcf\u5f20\u56fe\u7247\u7684\u4ef7\u683c\uff0c\u5355\u4f4d\u5143\u3002"
+          "title": "\u6bcf\u5f20\u56fe\u7247\u7684\u6a21\u62df\u8ba1\u4ef7\u53c2\u6570\uff0c\u5355\u4f4d\u5143\u3002"
         }
       }
     },
@@ -8080,7 +8080,7 @@
     },
     "SKUPriceCurrency": {
       "type": "string",
-      "title": "- CNY: \u4ef7\u683c\u5355\u4f4d\u4e3a\u5143",
+      "title": "- CNY: \u6a21\u62df\u53c2\u6570\u5355\u4f4d\u4e3a\u5143",
       "default": "PRICE_UNIT_UNSPECIFIED",
       "enum": [
         "PRICE_UNIT_UNSPECIFIED",
@@ -9281,6 +9281,7 @@
       }
     },
     "v1alpha1CostMockConfig": {
+      "description": "Simulated parameters for usage and quota analysis; does not represent customer billing or actual pricing.",
       "type": "object",
       "properties": {
         "gpuCosts": {
@@ -11609,7 +11610,7 @@
           "$ref": "#/definitions/v1alpha1PublicModelConfig"
         },
         "publicModelPrice": {
-          "title": "\u516c\u5171\u6a21\u578b\u8c03\u7528\u7684\u4ef7\u683c\uff0c\u5f53 public_endpoint_enabled = true \u65f6\u6709\u6548\u3002\n\u5982\u679c\u6b64\u5b57\u6bb5\u4e0d\u5b58\u5728\uff0c\u8868\u793a\u7cfb\u7edf\u9519\u8bef\uff0c\u4e0d\u5141\u8bb8\u8c03\u7528\u3002\nList \u7684\u65f6\u5019\uff0c\u9700\u8981\u4f20\u9012 showPublicModelPrice = true \u624d\u4f1a\u8fd4\u56de\u6b64\u5b57\u6bb5\u3002",
+          "title": "\u516c\u5171\u6a21\u578b\u8c03\u7528\u7684\u6a21\u62df\u8ba1\u4ef7\u53c2\u6570\uff08\u4ec5\u7528\u4e8e\u7528\u91cf\u7edf\u8ba1\u4e0e\u914d\u989d\u5206\u6790\uff0c\u4e0d\u4ee3\u8868\u5bf9\u5ba2\u8d26\u5355\u6216\u5b9e\u9645\u5b9a\u4ef7\uff09\uff0c\u5f53 public_endpoint_enabled = true \u65f6\u6709\u6548\u3002\n\u5982\u679c\u6b64\u5b57\u6bb5\u4e0d\u5b58\u5728\uff0c\u8868\u793a\u7cfb\u7edf\u9519\u8bef\uff0c\u4e0d\u5141\u8bb8\u8c03\u7528\u3002\nList \u7684\u65f6\u5019\uff0c\u9700\u8981\u4f20\u9012 showPublicModelPrice = true \u624d\u4f1a\u8fd4\u56de\u6b64\u5b57\u6bb5\u3002",
           "$ref": "#/definitions/ModelPrice"
         },
         "readme": {
@@ -12681,7 +12682,7 @@
         },
         "pricePerUnit": {
           "type": "string",
-          "title": "\u6bcf\u4e2a Product \u5355\u4f4d\u7684\u4ef7\u683c\uff0c\u5355\u4f4d\u5143"
+          "title": "\u6bcf\u4e2a Product \u5355\u4f4d\u7684\u6a21\u62df\u8ba1\u4ef7\u53c2\u6570\uff0c\u5355\u4f4d\u5143"
         },
         "region": {
           "type": "string"
