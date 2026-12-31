@@ -11283,7 +11283,7 @@
         },
         "modelScoped": {
           "type": "boolean",
-          "title": "资源键是否已按具体卡型拆分（true 如 huawei.com/Ascend910B3；false 表示同厂商多卡型共享通用资源键）"
+          "title": "资源键是否已按具体卡型拆分（true 如 <vendor>/<GPU model>；false 表示同厂商多卡型共享通用资源键）"
         },
         "models": {
           "type": "array",
@@ -11325,7 +11325,7 @@
         },
         "type": {
           "type": "string",
-          "title": "对应 GPUSetting.type（如 nvidia、vgpu、ascend910b3）"
+          "title": "对应 GPUSetting.type（如 nvidia、vgpu、<gpu-type>）"
         }
       }
     },
